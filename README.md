@@ -1,1 +1,1 @@
-be useful.
+trying to be useful.
